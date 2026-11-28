@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAHA PAY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fa;font-family:Arial;color:#172033}
+header{background:#101b36;color:white;padding:22px;border-radius:0 0 22px 22px}
+.brand{font-size:27px;font-weight:bold;color:#ffd43b}
+header p{color:#dce4f5}
+.container{padding:18px;max-width:500px;margin:auto}
+.balance{background:#172c55;color:white;padding:22px;border-radius:18px;margin-top:18px}
+.balance h1{margin:8px 0;font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.item{background:white;padding:17px 5px;border-radius:15px;text-align:center;box-shadow:0 2px 8px #ddd}
+.item span{font-size:27px}
+.item p{font-size:13px;margin-bottom:0}
+h3{margin-top:25px}
+.notice{background:#fff4d6;padding:14px;border-radius:12px;font-size:13px}
+button{border:0;background:#eabf27;padding:13px;border-radius:10px;font-weight:bold;width:100%;margin-top:12px}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">YAHA PAY</div>
+<p>One App. All Payments.</p>
+</header>
+<main class="container">
+<div class="balance">
+Your Payment Account
+<h1>Welcome!</h1>
+<p>Manage your payments securely</p>
+</div>
+
+<h3>Payment Services</h3>
+<div class="grid">
+<div class="item" onclick="demo()"><span>📱</span><p>Scan & Pay</p></div>
+<div class="item" onclick="demo()"><span>💸</span><p>Send Money</p></div>
+<div class="item" onclick="demo()"><span>🏦</span><p>Bank Account</p></div>
+<div class="item" onclick="demo()"><span>💳</span><p>Cards</p></div>
+<div class="item" onclick="demo()"><span>📲</span><p>Recharge</p></div>
+<div class="item" onclick="demo()"><span>🧾</span><p>Bill Payment</p></div>
+</div>
+
+<h3>Recent Transactions</h3>
+<div class="notice">No transactions yet.</div>
+<h3>YAHA PAY</h3>
+<div class="notice">
+Demo interface only. Real payments are not enabled.
+Bank and authorized UPI partner integration is required.
+</div>
+<button onclick="demo()">Get Started</button>
+</main>
+<script>
+function demo(){
+alert("YAHA PAY demo. Secure payment services will be enabled after authorized integration.");
+}
+</script>
+</body>
+</html>

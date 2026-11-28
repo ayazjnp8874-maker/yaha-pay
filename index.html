@@ -108,9 +108,9 @@ setupRecaptcha().catch(error => {
 });
 
 sendButton.onclick = async () => {
-  let number = phone.value.trim().replace(/[\\s-]/g, "");
-  if (/^[6-9]\\d{9}$/.test(number)) number = "+91" + number;
-  if (!/^\\+91[6-9]\\d{9}$/.test(number)) {
+  let number = phone.value.trim().replace(/[\s-]/g, "");
+  if (/^[6-9]\d{9}$/.test(number)) number = "+91" + number;
+  if (!/^\+91[6-9]\d{9}$/.test(number)) {
     message.textContent = "10 digit Indian mobile number daalein.";
     return;
   }
